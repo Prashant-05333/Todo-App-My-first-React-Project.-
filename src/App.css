@@ -1,0 +1,520 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: chocolate;
+    color: white;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #1a1a1a;
+    padding: 15px 25px;
+    border-bottom: 1px solid #333;
+}
+
+.nav a {
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+    background-color: coral;
+}
+
+.nav a:hover {
+    color: #0ff;
+    box-shadow: 0 0 15px #0ff, 0 0 40px #0ff;
+}
+
+.nav button {
+    background: #e6ff00;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+.login {
+    max-width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #1e1e1e;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.login h2 {
+    margin-bottom: 20px;
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #2a2a2a;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.login input:focus {
+    outline: 1px solid #e6ff00;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background: #e6ff00;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.about {
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: #1e1e1e;
+    border-radius: 15px;
+}
+
+.about h2 {
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.app {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    background: black;
+    color: white;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.app h2 {
+    text-align: center;
+    width: 8ch;
+    margin-bottom: 10px;
+    animation: wave 1.2s infinite;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 3rem;
+    animation: typing 3s steps(14) 0.5s infinite alternate-reverse;
+}
+
+@keyframes typing {
+    from {
+        width: 0ch;
+    }
+}
+
+.input-box {
+    display: flex;
+    margin-top: 20px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 12px;
+    background: #1e1e1e;
+    border: none;
+    border-radius: 10px 0 0 10px;
+    color: white;
+}
+
+.input-box input:focus {
+    outline: none;
+}
+
+.input-box button {
+    background: #e6ff00;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.task {
+    background: #1e1e1e;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.task:hover {
+    transform: scale(1.02);
+}
+
+.task span {
+    cursor: pointer;
+    flex: 1;
+}
+
+.task button {
+    margin-left: 5px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.progress {
+    margin-top: 20px;
+}
+
+.progress p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.bar {
+    height: 8px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar div {
+    height: 100%;
+    background: linear-gradient(90deg, #e6ff00, #aaff00);
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e6ff00;
+    border-radius: 10px;
+}
+
+
+/* ===== ABOUT PAGE PREMIUM ===== */
+
+.about {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    color: red;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: red;
+}
+
+
+/* Card Style */
+
+.about-card {
+    background: #1e1e1e;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Highlight Card */
+
+.about-card.highlight {
+    background: linear-gradient(135deg, #e6ff00, #aaff00);
+    color: black;
+    font-weight: bold;
+}
+
+.about-card.highlight h2 {
+    color: red;
+    box-shadow: 0 0 15px #0ff, 0 0 40px red;
+}
+
+
+/* Text Styling */
+
+.about span {
+    color: #e6ff00;
+    font-weight: bold;
+}
+
+.about ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about ul li {
+    margin: 8px 0;
+    color: #ccc;
+}
+
+
+/* ===== REGISTER PAGE ===== */
+
+
+/* OTP BOX */
+
+.register h2 {
+    color: white;
+}
+
+.register {
+    max-width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #1e1e1e;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.otp-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.ot:hover {
+    transform: scale(0.9);
+}
+
+.otp-box input {
+    flex: 1;
+    padding: 12px;
+    background: #1e1e1e;
+    border: 1px solid #e6ff00;
+    border-radius: 8px;
+    color: white;
+}
+
+.otp-box button {
+    padding: 10px 12px;
+    background: #e6ff00;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.pass {
+    display: block;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 30px;
+    border-radius: 8px solid #e6ff00;
+}
+
+.otp {
+    display: block;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 30px;
+    border-radius: 8px;
+}
+
+
+/* Register Button */
+
+.main-btn {
+    width: 100%;
+    padding: 12px;
+    background: #e6ff00;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.guest-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: transparent;
+    border: 1px solid #e6ff00;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: yellow;
+}
+
+
+/* Profile Section */
+
+.profile-section {
+    position: relative;
+    margin-left: auto;
+}
+
+
+/* Icon */
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    background: #e6ff00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: auto;
+}
+
+
+/* Dropdown */
+
+.dropdown {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background: #1e1e1e;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.dropdown p {
+    margin-bottom: 10px;
+}
+
+.dropdown button {
+    width: 100%;
+    padding: 8px;
+    background: #e6ff00;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dropdown button:hover {
+    transform: scale(0.9);
+}
+
+.dropdown-btn {
+    display: block;
+    width: 130px;
+    height: 20px;
+    padding: 8px;
+    margin-top: 8px;
+    text-decoration: none;
+    text-align: center;
+    background: #e6ff00;
+    color: black;
+    background-color: #e6ff00;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.dropdown-btn:hover {
+    transform: scale(0.9);
+}
+
+
+/* ===== MOBILE (<= 600px) ===== */
+
+@media (max-width: 600px) {
+    /* Navbar */
+    .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 15px;
+    }
+    .nav-left {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    /* Profile icon right align */
+    .profile-section {
+        align-self: flex-end;
+    }
+    /* Dropdown */
+    .dropdown {
+        width: 150px;
+        right: 0;
+    }
+    /* Main App */
+    .app {
+        width: 90%;
+        margin: 30px auto;
+        padding: 15px;
+    }
+    /* Inputs */
+    .input-box input {
+        font-size: 14px;
+    }
+    /* Task */
+    .task {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    /* Register/Login */
+    .register,
+    .login {
+        width: 90%;
+        margin: 40px auto;
+        padding: 20px;
+    }
+    /* OTP box */
+    .otp-box {
+        flex-direction: column;
+    }
+    .otp-box button {
+        width: 100%;
+    }
+}
